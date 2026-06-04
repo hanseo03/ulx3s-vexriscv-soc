@@ -1,0 +1,6 @@
+*.bit 
+*.config 
+*.json 
+*.log 
+*.bin 
+*.elf 
